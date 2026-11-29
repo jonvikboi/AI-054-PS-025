@@ -72,5 +72,5 @@ pip install -r requirements.txt
 
 ## Current Status
 
-- **Week 1 (In Progress):** Requirements analysis, repository organization, database schema design, shared interfaces, backend architecture, case/SLA/CTR/STR specifications, test plan, and decision log.
-- **Week 2–4:** Pending Week 1 completion and official sample dataset arrival.
+- **Week 1 (Completed):** Requirements analysis, repository organization, verified SQLite schema (`database/schema.sql`), ER diagram (`docs/database_design.md`), shared contracts (`src/common/{constants,models,interfaces}.py`), module ownership (`docs/module_ownership.md`), backend architecture (`docs/backend_architecture.md`), provisional I/O formats (`docs/input_output_formats.md`), BR-01/BR-10/BR-11 state-machine & SLA design (`docs/case_management_design.md`), backend test plan (`docs/test_plan.md`), and decision log (`docs/decision_log.md`).
+- **Week 2–4:** Pending Week 2 start and official sample dataset arrival.
