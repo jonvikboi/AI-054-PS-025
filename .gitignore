@@ -1,5 +1,6 @@
-# Local AI / project context (never commit)
+# Local AI / project context & personal viva guides (never commit)
 PROJECT_CONTEXT.md
+viva_week1_study_guide.html
 
 # Python bytecode and caches
 __pycache__/
