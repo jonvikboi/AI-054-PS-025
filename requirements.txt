@@ -1,0 +1,3 @@
+# Runtime uses Python 3.10+ standard library only (sqlite3, dataclasses, csv, pathlib, datetime, calendar, decimal).
+# Testing dependency:
+pytest>=8.0.0

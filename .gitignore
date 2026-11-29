@@ -1,0 +1,39 @@
+# Local AI / project context (never commit)
+PROJECT_CONTEXT.md
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Runtime SQLite databases (generated during runs/tests)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Generated report outputs (preserve directory marker)
+output/*
+!output/.gitkeep
+
+# IDE and OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
